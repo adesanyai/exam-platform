@@ -1,0 +1,52 @@
+:root {
+  --ink: #17263c;
+  --paper: #f5f7f9;
+  --line: #d8dee6;
+  --accent: #1f6f5c;
+  --accent-dark: #175646;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; }
+
+.app-header {
+  background: var(--ink);
+  color: #fff;
+  padding: 1rem 0;
+  font-weight: 600;
+}
+
+.panel {
+  max-width: 30rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: .5rem;
+  padding: 2rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent-dark);
+  --bs-btn-hover-border-color: var(--accent-dark);
+  --bs-btn-active-bg: var(--accent-dark);
+  --bs-btn-active-border-color: var(--accent-dark);
+  --bs-btn-disabled-bg: var(--accent);
+  --bs-btn-disabled-border-color: var(--accent);
+}
+.avatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

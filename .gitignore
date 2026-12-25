@@ -1,0 +1,14 @@
+# Computer and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and archives
+*.log
+*.zip
+
+# Private files, if you ever add them
+.env
+.env.*
+# Installed packages
+node_modules/

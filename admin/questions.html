@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Question bank</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="app-header">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Online Examination System · Admin</span>
+      <div class="d-flex align-items-center gap-3">
+        <span id="adminAvatar" class="avatar" role="img"></span>
+        <button id="logoutBtn" type="button" class="btn btn-outline-light btn-sm">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="container py-4 d-none">
+    <button class="btn btn-primary" ><i class="bi bi-arrow-left" style="font-size: 0.9rem;"></i><a href="dashboard.html" style="text-decoration: none; color: white; "> Back to subjects</a></button>
+    <h1 id="pageTitle" class="h3 mt-2">Question bank</h1>
+    <p id="adminEmail" class="text-secondary"></p>
+    <div id="questionMessage" class="alert d-none" role="status"></div>
+
+    <div id="workspace" class="row g-4 d-none">
+      <div class="col-lg-5">
+        <form id="questionForm" class="card card-body">
+          <h2 id="formTitle" class="h5">Add question</h2>
+          <label for="questionText" class="form-label">Question</label>
+          <textarea id="questionText" class="form-control mb-3" rows="4" maxlength="2000" required></textarea>
+
+          <p class="mb-2">Options (select the correct one)</p>
+          <div id="optionFields"></div>
+
+          <button id="saveBtn" type="submit" class="btn btn-primary">Add question</button>
+          <button id="cancelBtn" type="button" class="btn btn-link d-none">Cancel editing</button>
+        </form>
+      </div>
+
+      <div class="col-lg-7">
+        <h2 id="listCount" class="h5">Questions</h2>
+        <input id="searchInput" type="search" class="form-control mb-3"
+        placeholder="Search by ID or question words" aria-label="Search questions">
+        <ul id="questionList" class="list-group mb-3"></ul>
+        <div class="d-flex justify-content-between align-items-center">
+          <button id="prevBtn" type="button" class="btn btn-outline-secondary btn-sm">Previous</button>
+          <span id="pageInfo" class="small"></span>
+          <button id="nextBtn" type="button" class="btn btn-outline-secondary btn-sm">Next</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/supabase-client.js"></script>
+  <script src="../js/admin/auth.js"></script>
+  <script src="../js/admin/modal.js"></script>
+  <script src="../js/admin/questions.js"></script>
+  <script src="../js/admin/dashboard.js"></script>
+</body>
+</html>
